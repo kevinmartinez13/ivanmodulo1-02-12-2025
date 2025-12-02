@@ -1,0 +1,13 @@
+{
+    "empresa": "TechCorp",
+    "empleados": [
+        {
+            "nombre": "Ana",
+            "puesto": "Desarrolladora"
+        },
+        {
+            "nombre": "Carlos",
+            "puesto": "Diseñador"
+        }
+    ]
+}

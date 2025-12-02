@@ -1,0 +1,20 @@
+{
+  "fecha_actualizacion": "2025-12-02T10:41:17.220367",
+  "total": 2,
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Laptop",
+      "precio": 800,
+      "categoria": "Electrónicos",
+      "fecha_creacion": "2025-12-02T10:41:17.220239"
+    },
+    {
+      "id": 2,
+      "nombre": "Mouse",
+      "precio": 25,
+      "categoria": "Accesorios",
+      "fecha_creacion": "2025-12-02T10:41:17.220314"
+    }
+  ]
+}

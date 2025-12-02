@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# PyCharm / VSCode
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Editor files
+*.swp
+
+# Generated files
+*.pyc
+
+# Node modules if any
+node_modules/
+
+# Optional: data files (uncomment to ignore large local datasets)
+# mis_datos/datos.csv
+# mis_datos/datos.json
+# mis_datos/ejemplo.txt
